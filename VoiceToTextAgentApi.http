@@ -1,0 +1,6 @@
+@VoiceToTextAgentApi_HostAddress = http://localhost:5034
+
+GET {{VoiceToTextAgentApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
